@@ -1,0 +1,8 @@
+soma = 0
+número = 6
+
+while numero <=32 :
+   soma += numero
+   número += 2
+
+print("a soma dos números de 5 a 33 é :", soma)
