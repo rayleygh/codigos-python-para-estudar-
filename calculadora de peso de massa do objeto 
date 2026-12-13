@@ -1,0 +1,16 @@
+massa = float(input("digite a massa do objeto (kg)" ))
+angulo = float(input("digite o angulo da inclinação 
+g = 9.81
+treta = math.rqdian(angulo)
+
+força = (massa.g)/math.cos(theta)
+
+if força < 1000
+  classificação = "estrutura leve "
+elif força <= 3000 
+  classificação = " estrutura moderada" 
+else :
+  classificação = " estrutura pesada "
+
+print = (f" força de tração { força :2f } N ")
+print = (f" classificação {classificação}")
