@@ -1,7 +1,7 @@
 massa = float(input("digite a massa do objeto (kg)" ))
 angulo = float(input("digite o angulo da inclinação 
 g = 9.81
-treta = math.rqdian(angulo)
+theta = math.radian(angulo)
 
 força = (massa.g)/math.cos(theta)
 
